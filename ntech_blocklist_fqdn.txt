@@ -22,8 +22,6 @@
 amz.unixwiz.net
 b2.org.afilias-nst.org
 client.yota.ru
-crawler053.deepfield.net
-crawler128.deepfield.net
 dal215.hawkhost.com
 dns12.online.tj.cn
 ec2-13-251-226-4.ap-southeast-1.compute.amazonaws.com
