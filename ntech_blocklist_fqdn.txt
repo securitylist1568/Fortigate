@@ -17,11 +17,8 @@
 111-240-8-155.dynamic-ip.hinet.net
 111-240-85-167.dynamic-ip.hinet.net
 111-240-93-35.dynamic-ip.hinet.net
-139.84.162.169.vultrusercontent.com
 185-45-195-15.hostsailor.com
 59.210.203.35.bc.googleusercontent.com
-60-249-14-121.hinet-ip.hinet.net
-adventure.yatano.com
 amz.unixwiz.net
 b2.org.afilias-nst.org
 client.yota.ru
