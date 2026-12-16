@@ -1900,3 +1900,5 @@ opensportssciencesjournal.co
  *.polyfill.io
  8kultradnscloud.ru
  *.8kultradnscloud.ru
+ opensportssciencesjournal.com
+ *.opensportssciencesjournal.com
