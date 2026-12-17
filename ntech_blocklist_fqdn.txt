@@ -37,5 +37,4 @@ recyber.net
 smtp1.telemach.net
 static-47-190-92-156.dlls.tx.frontiernet.net
 static-ip-250-192-65-202.rev.dyxnet.com
-static.100.243.161.5.clients.your-server.de
 users219.vip.heteml.jp
