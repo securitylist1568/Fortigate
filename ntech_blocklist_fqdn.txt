@@ -23,6 +23,7 @@ amz.unixwiz.net
 b2.org.afilias-nst.org
 client.yota.ru
 crawler053.deepfield.net
+crawler143.deepfield.net
 dal215.hawkhost.com
 dns12.online.tj.cn
 elasticsearch7.do.intesols.int
