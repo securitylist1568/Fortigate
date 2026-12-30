@@ -37,5 +37,4 @@ recyber.net
 smtp1.telemach.net
 srv2090247.hstgr.cloud
 static-ip-250-192-65-202.rev.dyxnet.com
-static.vnpt-hanoi.com.vn
 users219.vip.heteml.jp
