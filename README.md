@@ -89,6 +89,7 @@ Kali Linux (自動化腳本 repo: Fortigate-Dev)
 | `NTNU-AcademicWebsites-CSIE-1.txt` | 資工系（CSIE）專屬學術網站伺服器 IP 清單（21 筆） |
 | `NTNU-AcademicWebsites-CSIE-2.txt` | 資工系（CSIE）第二組專屬學術網站伺服器 IP 清單（4 筆） |
 | `Security-UCP-maintenance-v1.txt` | 資安暨網路管理平台（UCP）維護清單（含弱點掃描系統主機 140.122.66.124，26 筆） |
+| `g-NTNU-Vans-ExternalIP-list-v1` | 校外管理維護用允許清單（VANS 外部 IP / CIDR 與 IP 區段，18 筆） |
 
 ---
 
