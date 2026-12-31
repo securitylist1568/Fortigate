@@ -1,0 +1,4 @@
+#只允許校內連線清單FQDN
+vans.ntnu.edu.tw
+itcscan.ntnu.edu.tw
+vmapply-test.itc.ntnu.edu.tw
