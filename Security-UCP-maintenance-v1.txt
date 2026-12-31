@@ -76,7 +76,3 @@
 140.122.63.43
 # http://websecurity.itc.ntnu.edu.tw/VulScanSystem/
 140.122.66.124
-#只允許校內連線清單
-vans.ntnu.edu.tw
-itcscan.ntnu.edu.tw
-vmapply-test.itc.ntnu.edu.tw
