@@ -21,7 +21,6 @@
 118-168-164-184.dynamic-ip.hinet.net
 118-168-178-62.dynamic-ip.hinet.net
 185-45-195-15.hostsailor.com
-aa27e38f.sea.customer.misaka.io
 amz.unixwiz.net
 b2.org.afilias-nst.org
 client.yota.ru
