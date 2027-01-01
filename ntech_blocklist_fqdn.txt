@@ -19,7 +19,6 @@
 111-240-93-35.dynamic-ip.hinet.net
 185-45-195-15.hostsailor.com
 2d83453c.mow.customer.misaka.io
-60-249-14-121.hinet-ip.hinet.net
 amz.unixwiz.net
 b2.org.afilias-nst.org
 client.yota.ru
@@ -36,6 +35,5 @@ pinkytales.com
 proxy-ca002-ext2.a.ahrefs.com
 recyber.net
 smtp1.telemach.net
-static-173-249-255-209.cust.tzulo.com
 static-ip-250-192-65-202.rev.dyxnet.com
 users219.vip.heteml.jp
