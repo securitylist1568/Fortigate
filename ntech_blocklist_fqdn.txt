@@ -19,7 +19,6 @@
 111-240-93-35.dynamic-ip.hinet.net
 185-45-195-15.hostsailor.com
 210.149.18.175.adsl-pool.jlccptt.net.cn
-66.210.203.35.bc.googleusercontent.com
 79.210.203.35.bc.googleusercontent.com
 amz.unixwiz.net
 b2.org.afilias-nst.org
